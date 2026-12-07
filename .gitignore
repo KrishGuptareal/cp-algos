@@ -1,3 +1,5 @@
-.cph
-.exe
-.out
+*.cph
+*.exe
+*.out
+*.txt
+
